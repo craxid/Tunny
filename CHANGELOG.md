@@ -7,6 +7,10 @@ entri terbaru paling atas, format `#<versionCode> Versi <nama>: ...`,
 antarentri dipisah baris kosong. Aplikasi menampilkan entri teratas
 di dialog pembaruan dan dialog "Baru di Tunny X" sesudah update.
 
+## 1.0.2
+
+- #3 fix update dialog and About version
+
 ## 1.0.1
 
 - #2 add UDP Custom mode
